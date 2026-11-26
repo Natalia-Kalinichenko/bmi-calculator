@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="styles.css">
+	<title>FitScale — BMI Calculator</title>
+</head>
+<body>
+	<header class="site-header">
+		<div class="header-inner">
+			<a href="index.html" class="brand-link">
+				<h1 class="logo">Fit<span>Scale</span></h1>
+				<p class="tagline">Know your body mass index</p>
+			</a>
+		</div>
+	</header>
+
+	<main class="site-main">
+		<div class="calc-layout">
+			<section class="card">
+				<h2 class="card-title">Calculate BMI</h2>
+				<p class="card-desc">Enter your weight and height to get your Body Mass Index.</p>
+
+				<div class="form-grid">
+					<div class="form-group">
+						<label for="weight" class="form-label">Weight (kg)</label>
+						<input type="number" id="weight" class="form-control" placeholder="70" step="0.1" min="20" max="300">
+					</div>
+					<div class="form-group">
+						<label for="height" class="form-label">Height (cm)</label>
+						<input type="number" id="height" class="form-control" placeholder="175" step="0.1" min="50" max="250">
+					</div>
+				</div>
+
+				<div class="btn-row">
+					<button type="button" class="btn btn-primary">Calculate</button>
+					<button type="button" class="btn btn-outline">Clear</button>
+				</div>
+			</section>
+
+			<section class="card result-card">
+				<h2 class="card-title">Result</h2>
+				<div class="bmi-value">—</div>
+				<p class="bmi-label result-placeholder">Your BMI will appear here</p>
+
+				<ul class="bmi-scale">
+					<li><span class="dot dot-blue"></span> &lt; 16 — Severe underweight</li>
+					<li><span class="dot dot-cyan"></span> 16 – 18.5 — Underweight</li>
+					<li><span class="dot dot-green"></span> 18.5 – 25 — Normal</li>
+					<li><span class="dot dot-yellow"></span> 25 – 30 — Overweight</li>
+					<li><span class="dot dot-orange"></span> 30 – 35 — Obese (I)</li>
+					<li><span class="dot dot-red"></span> &gt; 35 — Obese (II–III)</li>
+				</ul>
+			</section>
+		</div>
+	</main>
+
+	<footer class="site-footer">
+		<div class="footer-inner"><a href="https://code.mu">code.mu</a> &copy; 2026 FitScale</div>
+	</footer>
+
+<script src = 'script.js'></script>
+</body>
+</html>
