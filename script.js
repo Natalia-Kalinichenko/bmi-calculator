@@ -53,3 +53,5 @@ clear.addEventListener('click', function () {
     result.textContent = '—';
     label.textContent = 'Your BMI will appear here.';
 })
+
+// Git practice
