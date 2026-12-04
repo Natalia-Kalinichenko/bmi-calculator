@@ -55,3 +55,5 @@ clear.addEventListener('click', function () {
 })
 
 // Git practice
+
+// New feature: BMI history
